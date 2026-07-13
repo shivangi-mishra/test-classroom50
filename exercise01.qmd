@@ -1,0 +1,66 @@
+---
+title: "Hello World"
+date: 2026-01-01
+author: "Your Name"
+format: html
+embed-resources: true
+---
+
+## Getting started
+
+### Rendering your first QMD file
+
+How can we print hello World both in python and R.
+
+```{r}
+
+print("Hello , World!") #This is a comment. We use this when we want to explain something in our code.
+
+```
+
+### We can also do that in a function :
+
+```{r}
+hello_world <- function() {
+  "Hello, World!"
+}
+
+hello_world()
+#Change the function to print this is 'R and Python Class'
+```
+
+
+
+
+## Now we use python in the same 
+
+
+```{python}
+
+print("Hello , World!") 
+
+```
+
+### We can also do that in a function :
+
+```{python}
+def hello_world(): 
+    print("Hello , World!")
+
+
+hello_world()
+
+```
+
+
+```{python}
+
+def hello_world():
+    print("Hello, World!")
+
+hello_world()
+#Change the function to print this is 'R and Python Class'
+```
+
+
+
